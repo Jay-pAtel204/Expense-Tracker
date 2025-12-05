@@ -5,21 +5,24 @@ analyze spending patterns, and manage finances easily.
 
 1) Features:-
    
--Add, view, search, and filter expenses
--SQLite database for secure local storage
--Pie chart & bar chart analytics using Matplotlib
--Export all transactions to CSV
--Delete any record
--Clean and user-friendly Tkinter interface
+  -Add, view, search, and filter expenses
+
+  -SQLite database for secure local storage
+  
+  -Pie chart & bar chart analytics using Matplotlib
+  
+  -Export all transactions to CSV
+  
+  -Delete any record
+  
+  -Clean and user-friendly Tkinter interface
 
 2) Technologies Used:-
 
--Python
--Tkinter
--SQLite
--Matplotlib
+-Python, Tkinter, SQLite, Matplotlib
 
 3) Analytics Included:-
 
 -Spending distribution by category (Pie chart)
+
 -Category-wise spending comparison (Bar chart)
